@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #aa3bff;
+  --color-accent-bg: rgba(170, 59, 255, 0.1);
+  --color-accent-border: rgba(170, 59, 255, 0.5);
+  --color-surface: #f4f3ec;
+  --color-border: #e5e4e7;
+  --color-text: #6b6375;
+  --color-text-heading: #08060d;
+}
+
+@layer base {
+  body {
+    @apply m-0 bg-white text-text antialiased;
+  }
+
+  #root {
+    @apply mx-auto flex min-h-svh max-w-[1126px] flex-col border-x border-border text-center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-accent: #c084fc;
+    --color-accent-bg: rgba(192, 132, 252, 0.15);
+    --color-accent-border: rgba(192, 132, 252, 0.5);
+    --color-surface: #1f2028;
+    --color-border: #2e303a;
+    --color-text: #9ca3af;
+    --color-text-heading: #f3f4f6;
+  }
+
+  body {
+    background: #16171d;
+  }
+}
+
+@keyframes bounce-dot {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
